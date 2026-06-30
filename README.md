@@ -3,6 +3,7 @@
 
 This project simply reproduces the boot sound of a retro Japanese PC using an ESP32 and a MAX98357A.
 
+- Please connect a speaker rated at approximately 8 ohms and 2 watts.
 - The sound plays automatically on boot.
 - That's it.
 - If you attach a tactile switch, the sound plays every time you press it.
